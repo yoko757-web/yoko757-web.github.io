@@ -1,1 +1,1 @@
-# yoko757-web.gidhub.io
+# yoko757-web.github.io
